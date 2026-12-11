@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://innov8ai.uk/sitemap.xml
