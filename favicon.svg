@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13 13 174 174">
+<style>g{color:#000}@media (prefers-color-scheme:dark){g{color:#fff}}</style>
+<defs><mask id="g" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="200"><rect width="200" height="200" fill="#fff"/><path d="M112.11 82.65 L87.89 109.56" stroke="#000" stroke-width="34" fill="none"/></mask></defs>
+<g><path d="M100 96.11 L79.11 72.91 A28.1 28.1 0 1 1 120.89 72.91 L76.79 121.88 A31.23 31.23 0 1 0 123.21 121.88 Z" mask="url(#g)" fill="none" stroke="currentColor" stroke-width="26" stroke-linejoin="round"/><path d="M120.89 72.91 L76.79 121.88" fill="none" stroke="currentColor" stroke-width="26"/></g>
+</svg>
